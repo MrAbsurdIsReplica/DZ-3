@@ -2,10 +2,10 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 20px;
-    background-color: blue;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
 }
 
 header {
-    background-color: #f0f0f0;
+    background-color: rgba(255, 255, 255, 0.9);
     padding: 10px;
 }
